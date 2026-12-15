@@ -3068,3 +3068,17 @@ html[dir=rtl] .scr>.hero-hd>b{padding:0 68px 0 70px}
 
 /* "Quiz opens 24 h before kick-off" locked note: smaller label (user 2026-12-15) */
 .btn.qnote{font-size:14px;letter-spacing:.02em}
+
+/* Home: points + streak as ONE loyalty-style tier card (user 2026-12-15) */
+.tier.hmly{display:block;width:auto;height:auto;margin:12px 20px 0;padding:18px 20px 16px;cursor:pointer}
+.hmly-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hmly .tt{max-width:none}
+.hmly .tt b{font-style:normal;font-size:46px}
+.hmly .tpb{width:100%;margin-top:14px}
+.hmly-nx{margin:6px 0 0;font-size:12.5px;font-weight:700;opacity:.8}
+.hmly-st{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(8,13,32,.14)}
+.hmly-st b{display:block;font-size:13px;font-weight:800}
+.hmly-st small{display:block;font-size:11.5px;font-weight:600;opacity:.75}
+.hmly-st .dots{display:flex;gap:5px;flex:none}
+.hmly-st .dots i{width:12px;height:12px;border-radius:50%;border:1.5px solid rgba(8,13,32,.35)}
+.hmly-st .dots i.on{background:var(--ink);border-color:var(--ink)}
