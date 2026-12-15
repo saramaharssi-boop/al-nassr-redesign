@@ -105,7 +105,7 @@ function home(){
     ${md?`<button class="btn y full tap" data-go="matchday" data-mcs="live">${T('Take the quiz · +50','خذ الاختبار · ٥٠+')}</button>`:S.locked?`<button class="btn o full qnote" disabled>${T('Quiz opens 24 h before kick-off','الاختبار يفتح قبل المباراة بـ٢٤ ساعة')}</button>`:`<button class="btn y full tap" data-go="sheet">${T('Predict the score · +50','توقّع النتيجة · ٥٠+')}</button>`}
   </div>
 
-  <div class="tier silver hmly tap" data-go="loyalty">${tierPat('silver')}<i class="tsh"></i>
+  <div class="tier silver hmly tap" data-go="loyalty"><i class="tsh"></i>
     <div class="hmly-top"><div class="tt"><small>${T('Your points · Silver','نقاطك · فضي')}</small><b class="num">${N(2350)}</b><span>${T('+200 pending','٢٠٠+ قيد المراجعة')}</span></div>
       <span class="tic"><i class="foil" aria-hidden="true"></i></span></div>
     <div class="tpb"><i style="width:78%"></i></div><p class="hmly-nx">${T('650 to video call with players','٦٥٠ لمكالمة مع اللاعبين')}</p>
