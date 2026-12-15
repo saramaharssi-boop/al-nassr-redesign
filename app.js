@@ -106,7 +106,7 @@ function home(){
   </div>
 
   <div class="ps2">
-    <div class="tap" data-go="loyalty"><span class="lb">${T('Nassr points','نقاط النصر')}</span><b class="num">${N(2350)}</b><small>${T('+200 pending','٢٠٠+ قيد المراجعة')}</small><div class="pbar"><i style="width:78%"></i></div><small class="mt">${T('650 to video call with players','٦٥٠ لمكالمة مع اللاعبين')}</small></div>
+    <div class="tap" data-go="loyalty"><span class="lb">${T('Your points','نقاطك')}</span><b class="num">${N(2350)}</b><small>${T('+200 pending','٢٠٠+ قيد المراجعة')}</small><div class="pbar"><i style="width:78%"></i></div><small class="mt">${T('650 to video call with players','٦٥٠ لمكالمة مع اللاعبين')}</small></div>
     <div class="tap" data-go="challenges"><span class="lb">${T('Weekly streak','السلسلة الأسبوعية')}</span><b class="num"><span class="num">4</span> <em>${T('wks','أسابيع')}</em></b><small>${T('1 challenge this week keeps it','تحدي واحد هالأسبوع يحافظ عليها')}</small><div class="dots">${[1,1,1,1,0,0].map(o=>`<i class="${o?'on':''}"></i>`).join('')}</div></div>
   </div>
 
